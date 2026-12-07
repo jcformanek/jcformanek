@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Claude Formanek (jcformanek)
+# 👋 Hi, I'm Claude Formanek
 
 **Senior Research Engineer @ Recurvia | PhD @ University of Cape Town**  
 
