@@ -1,9 +1,5 @@
 # 👋 Hi, I'm Claude Formanek
 
-**Senior Research Engineer @ Recurvia | PhD @ University of Cape Town**  
-
----
-
 ## 🔎 About Me
 
 - **Senior Research Engineer** at at [Recurvia](https://www.recurvia.ai/) 
