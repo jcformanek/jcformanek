@@ -5,7 +5,7 @@
 ## 🔎 About Me
 
 - 🤖 Senior Research Engineer at at [Recurvia](https://www.recurvia.ai/) 
-- 🎓 PhD in Multi-Agent Reinforcement Learning @ University of Cape Town (UCT)
+- 🎓 PhD in *Multi-Agent Reinforcement Learning*, [Department of Mathematics, University of Cape Town](https://science.uct.ac.za/department-mathematics) (UCT)
 - 🧠 Member of [Shocklab](https://shocklab.net) research group at UCT
 - 🧑‍🤝‍🧑[Cooperative AI Foundation](https://www.cooperativeai.com/post/announcing-the-2025-cooperative-ai-phd-scholars) PhD Fellow
 
